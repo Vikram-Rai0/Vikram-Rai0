@@ -52,6 +52,6 @@ A classroom management application built to handle user roles, authentication wo
   ---
 ## 📫 Connect
 
-* **Email:** [](ccodework24@gmail.com)
-* **LinkedIn:** [](https://www.linkedin.com/in/vikram-rai-8679a3357)
+* **Email:** [ccodework@gmail.com](mailto:ccodework24@gmail.com)
+* **LinkedIn:** [Vikram Rai](https://www.linkedin.com/in/vikram-rai-8679a3357)
   
