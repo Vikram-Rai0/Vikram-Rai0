@@ -29,6 +29,6 @@ My primary stack revolves around **React, Node.js, Express, and SQL databases**,
 
 ## Connect
 
-- **Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL)
+- **Portfolio:** [Visit My Portfolio](https://vikram-portfolio-seven-psi.vercel.app/)
 - **LinkedIn:** [Vikram Rai](https://www.linkedin.com/in/vikram-rai-8679a3357)
 - **Email:** [ccodework24@gmail.com](mailto:ccodework24@gmail.com)
