@@ -4,7 +4,7 @@
 
 I build full-stack web applications with a focus on clean backend architecture, reliable database operations, and responsive interfaces.
 
-My primary stack is **React, Node.js, Express, and SQL databases**. I enjoy working on real-time features, concurrency problems, system design, and API development.
+My primary stack is **React, Next, Node.js, Express, SQL and PostgreSQL databases**. I enjoy working on real-time features, concurrency problems, system design, and API development.
 
 ---
 
