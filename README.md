@@ -28,7 +28,7 @@ I focus on writing maintainable code, solving real-world problems, and deliverin
 - Scalable backend systems
 - System design and application architecture
 - Testing and performance optimization
-- LLM API integration
+- Applied Ai engineering
 
 ---
 
