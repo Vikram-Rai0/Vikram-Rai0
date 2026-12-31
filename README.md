@@ -1,11 +1,7 @@
 # Hi, I'm Vikram Rai 
 
 ### Full-Stack Developer
-
-I build full-stack web applications with a focus on clean backend architecture, reliable database operations, and responsive interfaces.
-
-My primary stack is **React, Next, Node.js, Express, SQL and PostgreSQL databases**. I enjoy working on real-time features, concurrency problems, system design, and API development.
-
+I'm a Full-Stack Developer building reliable, scalable web applications with **React, Next.js, Node.js, Express, MySQL, and PostgreSQL**. I focus on clean backend architecture, efficient database operations, robust API development, and responsive interfaces. I enjoy tackling real-world engineering challenges involving real-time systems, concurrency, and system design.
 ---
 
 ## Projects
